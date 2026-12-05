@@ -35,15 +35,16 @@ Turnaround, with the brief in two paragraphs. The page is not a tile on the Work
 videos" lists. The six GIFs are 30-48 MB each (about 237 MB for the page), so
 they use `loading="lazy"` and must be uploaded with GitHub Desktop or git.
 
-## 24/60 Film Productions Logo & Branding
+## Simpler Setup, Easier Access (Pearson promotional video)
 
-`projects/24-60-film-productions.html` is a case study for the logo and
-brand assets built for 24/60 Film Productions: final logo animation (Vimeo),
-logo variations, the fly-in animation GIF (7 MB), the After Effects project,
-avatar, banner, and a thumbnail with the logo as a watermark. Assets are in
-`projects/24-60-film-productions/` (stills as WebP, resized from the originals).
-It is not a tile on the Work page; it is linked from the bottom of the Academy
-Museum page ("More logo animation"), and links back to it.
+`projects/pearson-simpler-setup.html` is a case study for the promotional video
+about the Unified Onboarding feature update: Vimeo embed (with its privacy code),
+style frames, a composite-shot collage (green-screen laptop footage before and
+after the interface is added), a UI collage, three animation GIFs (course tiles,
+LMS-to-Pearson, Open button; about 102 MB together), and the After Effects
+title project. It is not a tile on the Work page; link it from the bottom of
+other Pearson pages ("More Pearson product videos"). The GIFs use `loading="lazy"`
+and must be uploaded with GitHub Desktop or git.
 
 ## Client work grid
 
@@ -107,8 +108,7 @@ script.js                  Dark mode toggle button logic
 player.js                  Album track-list player logic
 CNAME                      Tells GitHub Pages to serve chadsteahly.com
 tagline-animation.gif      Animated tagline, used at the top of About
-Chad-Steahly-Resume-Media.pdf — media & entertainment resume, first Contact page button
-Chad-Steahly-Resume.pdf     — video production & content strategy resume, second button
+Chad-Steahly-Resume.pdf     — resume, linked from the Contact page button
 headshot.webp                 Your headshot — already in place on About
 ```
 
